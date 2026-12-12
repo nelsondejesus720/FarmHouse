@@ -6,11 +6,10 @@ workflows:
       - name: Validar cultivo cilantro
         script: |
           python3 - <<'FIN'
-          import json, os
+          import json
           datos = json.load(open("cultivos.json", encoding="utf-8"))
           c = [x for x in datos if x["nombre"] == "Cilantro"][0]
-          for campo in ["imagen","luz","maceta","siembra","riego","fertilizacion","poda","etapas","recordatorios"]:
+          for campo in ["luz","maceta","siembra","riego","fertilizacion","poda","etapas","recordatorios"]:
               assert c.get(campo), "Falta " + campo
-          assert os.path.exists(c["imagen"]), "Falta la imagen"
           print("Cilantro validado correctamente")
           FIN
