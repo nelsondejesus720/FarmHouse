@@ -1,0 +1,7 @@
+workflows:
+  validar-farmhouse:
+    name: Validar FarmHouse
+    instance_type: mac_mini_m2
+    scripts:
+      - name: Verificar documentacion
+        script: test -s readme
