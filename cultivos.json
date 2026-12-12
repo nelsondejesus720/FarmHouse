@@ -1,0 +1,18 @@
+[
+  {"nombre": "Ají"},
+  {"nombre": "Tomate"},
+  {"nombre": "Limones"},
+  {"nombre": "Ajos"},
+  {
+    "nombre": "Cilantro",
+    "imagen": "cilantro.jpg",
+    "luz": "4 a 6 horas de sol",
+    "maceta": "20 cm de profundidad, con drenaje",
+    "siembra": "Semillas directamente en la maceta",
+    "riego": "Cada 1 o 2 días, sin encharcar",
+    "fertilizacion": "Abono orgánico cada 3 o 4 semanas",
+    "poda": "Cortar hojas exteriores, máximo un tercio",
+    "etapas": "Germinación, crecimiento y cosecha",
+    "recordatorios": "Riego, abono y cosecha"
+  }
+]
